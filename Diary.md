@@ -9,3 +9,15 @@ The cornerstones of the project as of this meeting are:
 3. Deletion of irrelevant data
 
 It has been suggested that initially the focus will be on single page photographs, this will later be expanded to two page photos. 
+
+For initial research relevant articles about image processing had been suggested, although at the current stage the project is thought about in terms of deep learning, some insight could be gained from traditional image processing techniques.
+
+The following articles were suggested:
+
+* [Separating compound figures in journal articles to allow for subfigure classification](https://www.researchgate.net/profile/Henning_Mueller2/publication/235335081_Separating_compound_figures_in_journal_articles_to_allow_for_subfigure_classification/links/02e7e525ea50c3a6b5000000/Separating-compound-figures-in-journal-articles-to-allow-for-subfigure-classification.pdf)
+
+* [Detecting a Cell Using Image Segmentation](https://www.mathworks.com/help/images/examples/detecting-a-cell-using-image-segmentation.html)
+
+* [Adaptive thresholding for binarization](https://blogs.mathworks.com/steve/2016/07/25/adaptive-thresholding-for-binarization/)
+
+The most relevant of which is Separating compound figures in journal articles to allow for subfigure classification, as it deals with a somewhat similar issue.

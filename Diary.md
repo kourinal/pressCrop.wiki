@@ -21,3 +21,13 @@ The following articles were suggested:
 * [Adaptive thresholding for binarization](https://blogs.mathworks.com/steve/2016/07/25/adaptive-thresholding-for-binarization/)
 
 The most relevant of which is Separating compound figures in journal articles to allow for subfigure classification, as it deals with a somewhat similar issue.
+
+4/11/2017
+After reading through Separating compound figures in journal articles to allow for subfigure classification, it seems the most relevant information is text detection, for removal. I have decided to use matlab to create a training set for the learning algorithm.
+
+14/11/2017
+Writing the proposal, it seems there are several programms that partially solve our problem. 
+
+
+
+

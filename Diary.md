@@ -28,6 +28,7 @@ After reading through Separating compound figures in journal articles to allow f
 14/11/2017
 Writing the proposal, it seems there are several programms that partially solve our problem. 
 
-
+17/01/2018
+Maybe try using edge/countour detection before using the opening function, keep the coordinates and try to clean the picture after the opening using those coordinates.
 
 

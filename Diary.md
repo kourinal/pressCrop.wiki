@@ -31,4 +31,5 @@ Writing the proposal, it seems there are several programms that partially solve 
 17/01/2018
 Maybe try using edge/countour detection before using the opening function, keep the coordinates and try to clean the picture after the opening using those coordinates.
 
-
+24/01/2018
+After finding largest connected component, we should use either skeltonize or median axis to ampifly the lines for the hough transform.

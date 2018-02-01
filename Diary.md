@@ -1,4 +1,4 @@
-Meeting:1/11/2017
+Meeting:# 1/11/2017
 
 At this meeting a general direction has been decided for the project, cornerstones had been suggested and a course of action has been suggested to start the project off.
 The first assignment would be to create a training set of pictures, which would comprise of TIFs of newspapers and the coordinates of the crop, this would either require some kind of script, a dedicated program or to be done manually.
@@ -22,23 +22,27 @@ The following articles were suggested:
 
 The most relevant of which is Separating compound figures in journal articles to allow for subfigure classification, as it deals with a somewhat similar issue.
 
-4/11/2017
+# 4/11/2017
 After reading through Separating compound figures in journal articles to allow for subfigure classification, it seems the most relevant information is text detection, for removal. I have decided to use matlab to create a training set for the learning algorithm.
 
-14/11/2017
+# 14/11/2017
 Writing the proposal, it seems there are several programms that partially solve our problem. 
 
-23/12/2017
+# 15/11/2017
+The way the dataset is created needs changed, I will be using feature detection to find the desired output in unprocessed images. The desired output will be cropped by manually.
+
+# 23/12/2017
 Attempting to single out the actual relevant page of the newspaper, the biggest challenge is trying seperating the current page and the part of the page next to it, that is also in the photo.
 
-24/12/2017
+# 24/12/2017
 In my current data, there's always a line seprating the relvant part of the page, if I use an opening function, it shold seperate the lines on the image and leave this line distinct enough so I can use it.
 
-29.12.2017
+
+# 29.12.2017
 The best way for cleaning up the images seems to be suing the opening morphological function. The results are mostly alright, however there are many 'noisy' areas.
 
-17/01/2018
+# 17/01/2018
 Maybe try using edge/countour detection before using the opening function, keep the coordinates and try to clean the picture after the opening using those coordinates.
 
-24/01/2018
+# 24/01/2018
 After finding largest connected component, we should use either skeltonize on median axis to ampifly the lines for the hough transform. For solving largest component connectivty issues use a rectangle around the entire image.

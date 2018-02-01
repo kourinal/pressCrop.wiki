@@ -28,7 +28,7 @@ After reading through Separating compound figures in journal articles to allow f
 14/11/2017
 Writing the proposal, it seems there are several programms that partially solve our problem. 
 
-29.12.2018
+29.12.2017
 The best way for cleaning up the images seems to be suing the opening morphological function. The results are mostly alright, however there are many 'noisy' areas.
 
 17/01/2018

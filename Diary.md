@@ -28,6 +28,12 @@ After reading through Separating compound figures in journal articles to allow f
 14/11/2017
 Writing the proposal, it seems there are several programms that partially solve our problem. 
 
+23/12/2017
+Attempting to single out the actual relevant page of the newspaper, the biggest challenge is trying seperating the current page and the part of the page next to it, that is also in the photo.
+
+24/12/2017
+In my current data, there's always a line seprating the relvant part of the page, if I use an opening function, it shold seperate the lines on the image and leave this line distinct enough so I can use it.
+
 29.12.2017
 The best way for cleaning up the images seems to be suing the opening morphological function. The results are mostly alright, however there are many 'noisy' areas.
 

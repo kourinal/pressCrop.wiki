@@ -28,7 +28,7 @@ After reading through Separating compound figures in journal articles to allow f
 14/11/2017
 Writing the proposal, it seems there are several programms that partially solve our problem. 
 
-15/11/2017
+15/12/2017
 The way the dataset is created needs changed, I will be using feature detection to find the desired output in unprocessed images. The desired output will be cropped by manually.
 [Template Matching](https://docs.opencv.org/2.4/doc/tutorials/imgproc/histograms/template_matching/template_matching.html)
 

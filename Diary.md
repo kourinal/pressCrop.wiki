@@ -50,3 +50,7 @@ Maybe try using edge/countour detection before using the opening function, keep 
 After finding largest connected component, we should use either skeltonize on median axis to ampifly the lines for the hough transform. For solving largest component connectivty issues use a rectangle around the entire image.
 [OpenCV Hough](https://docs.opencv.org/2.4/doc/tutorials/imgproc/imgtrans/hough_lines/hough_lines.html)
 [OpenCV Skeleton](http://felix.abecassis.me/2011/09/opencv-morphological-skeleton/)
+
+21/02/2018
+Meeting: Image to large for skeletize function, resizing the image might help, maybe try different sizing options.
+Also add a closing operator.

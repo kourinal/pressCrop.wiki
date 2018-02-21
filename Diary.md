@@ -52,5 +52,5 @@ After finding largest connected component, we should use either skeltonize on me
 [OpenCV Skeleton](http://felix.abecassis.me/2011/09/opencv-morphological-skeleton/)
 
 21/02/2018
-Meeting: Image to large for skeletize function, resizing the image might help, maybe try different sizing options.
-Also add a closing operator.
+Meeting: Image to large for skeletize function, resizing the image might help, maybe try different sizing options(keep the skeletized data).
+Also add a closing operator. Try RANSAC instead of skeletize.

@@ -57,4 +57,5 @@ Also add a closing operator. Try RANSAC instead of skeletize.
 
 12/03/2018
 Decent results after scaling the images and running hough transform, however it is unclear how to progress because there are too many lines present and it is unclear how to differentiate bewtween 'noise' lines and acutaly needed ones.
-As an alternative Dijkstra's shortest path algorithm came up again [Code example](https://stackoverflow.com/questions/43698577/calculating-the-shortest-path-between-two-points-in-a-bitmap-in-python).
+As an alternative Dijkstra's shortest path algorithm came up again [Code example](https://stackoverflow.com/questions/43698577/calculating-the-shortest-path-between-two-points-in-a-bitmap-in-python), either that or Vertibri.
+The idea is that the entire image is a graph and each pixel is a node, an edge weight between two white pixels will cost less than between two black pixels, this will allow us to spot the line we are looking for.

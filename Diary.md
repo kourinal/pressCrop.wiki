@@ -54,3 +54,7 @@ After finding largest connected component, we should use either skeltonize on me
 21/02/2018
 Meeting: Image to large for skeletize function, resizing the image might help, maybe try different sizing options(keep the skeletized data).
 Also add a closing operator. Try RANSAC instead of skeletize.
+
+12/03/2018
+Decent results after scaling the images and running hough transform, however it is unclear how to progress because there are too many lines present and it is unclear how to differentiate bewtween 'noise' lines and acutaly needed ones.
+As an alternative Dijkstra's shortest path algorithm came up again [Code example](https://stackoverflow.com/questions/43698577/calculating-the-shortest-path-between-two-points-in-a-bitmap-in-python).

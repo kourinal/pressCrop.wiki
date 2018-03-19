@@ -59,3 +59,11 @@ Also add a closing operator. Try RANSAC instead of skeletize.
 Decent results after scaling the images and running hough transform, however it is unclear how to progress because there are too many lines present and it is unclear how to differentiate bewtween 'noise' lines and acutaly needed ones.
 As an alternative Dijkstra's shortest path algorithm came up again [Code example](https://stackoverflow.com/questions/43698577/calculating-the-shortest-path-between-two-points-in-a-bitmap-in-python) Bellman Ford and Vertibri are also viable if not better options.
 The idea is that the entire image is a graph and each pixel is a node, an edge weight between two white pixels will cost less than between two black pixels, this will allow us to spot the line we are looking for.
+
+17/03/2018
+To actaully use a shortest path algorithm on an image I'll need to convert the images into graphs.
+[Simple object recognition based on spatial relations and visual features represented using irregular pyramids](https://link.springer.com/article/10.1007/s11042-011-0938-3)
+
+[Graph-Theoretical Methods in Computer Vision](http://www.cs.toronto.edu/~sven/Papers/graph02.pdf)
+
+[Image Processing using Graphs](http://www.cb.uu.se/~filip/ImageProcessingUsingGraphs/LectureNotes/Lecture1.pdf)

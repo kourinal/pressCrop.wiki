@@ -62,6 +62,7 @@ The idea is that the entire image is a graph and each pixel is a node, an edge w
 
 17/03/2018
 To actaully use a shortest path algorithm on an image I'll need to convert the images into graphs.
+
 [Simple object recognition based on spatial relations and visual features represented using irregular pyramids](https://link.springer.com/article/10.1007/s11042-011-0938-3)
 
 [Graph-Theoretical Methods in Computer Vision](http://www.cs.toronto.edu/~sven/Papers/graph02.pdf)

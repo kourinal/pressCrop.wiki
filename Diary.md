@@ -70,4 +70,5 @@ To actaully use a shortest path algorithm on an image I'll need to convert the i
 [Image Processing using Graphs](http://www.cb.uu.se/~filip/ImageProcessingUsingGraphs/LectureNotes/Lecture1.pdf)
 
 19/03/2018
-Turn image into matrix and use dynamic programming, use simple synthetic image first for results. 
+* Turn image into matrix and use dynamic programming, use simple synthetic image first for results. 
+* Add histogram matching to all picures.

@@ -72,3 +72,6 @@ To actaully use a shortest path algorithm on an image I'll need to convert the i
 19/03/2018
 * Turn image into matrix and use dynamic programming, use simple synthetic image first for results. 
 * Add histogram matching to all picures.
+
+7/5/2018
+Build graph directly instead of adjecancy matrix

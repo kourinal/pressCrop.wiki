@@ -74,4 +74,9 @@ To actaully use a shortest path algorithm on an image I'll need to convert the i
 * Add histogram matching to all picures.
 
 7/5/2018
-Build graph directly instead of adjecancy matrix
+The adjecancy matrix created from the image is too large, need to build the graph directly and try and run the shortest path then.
+
+2/6/2018
+The Shortest path is working in cases in which the seperating line is not borken up or broken up only lsightly,
+need to find a way to get rid of the edges in the picture so that the path must go through the seperating line.
+Possibly use a fourier transform to get rid of the edges.
